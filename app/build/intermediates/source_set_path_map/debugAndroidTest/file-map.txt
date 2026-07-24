@@ -1,0 +1,35 @@
+com.vibe.app.test.app-jetified-ui-text-release-0 C:\Users\khanm75\.gradle\caches\transforms-3\01282a0fca8255ea05a4e133e0085002\transformed\jetified-ui-text-release\res
+com.vibe.app.test.app-jetified-ui-release-1 C:\Users\khanm75\.gradle\caches\transforms-3\065a1139417637f0aa16254bd2875210\transformed\jetified-ui-release\res
+com.vibe.app.test.app-jetified-runtime-saveable-release-2 C:\Users\khanm75\.gradle\caches\transforms-3\0d8c961115a5cfbf3f5e559dbedcd521\transformed\jetified-runtime-saveable-release\res
+com.vibe.app.test.app-lifecycle-livedata-core-2.7.0-3 C:\Users\khanm75\.gradle\caches\transforms-3\0e1c5a032cb54386cfeec424748c7ccc\transformed\lifecycle-livedata-core-2.7.0\res
+com.vibe.app.test.app-core-1.13.0-4 C:\Users\khanm75\.gradle\caches\transforms-3\14bbecf8f9cbec659c4a40c02a761a56\transformed\core-1.13.0\res
+com.vibe.app.test.app-jetified-ui-graphics-release-5 C:\Users\khanm75\.gradle\caches\transforms-3\17e0d9d531d2d57a6f367808f9fc332b\transformed\jetified-ui-graphics-release\res
+com.vibe.app.test.app-jetified-ui-unit-release-6 C:\Users\khanm75\.gradle\caches\transforms-3\1b26f1fd10e2d826797ecc34b0a2734e\transformed\jetified-ui-unit-release\res
+com.vibe.app.test.app-jetified-profileinstaller-1.3.1-7 C:\Users\khanm75\.gradle\caches\transforms-3\261c84acee9fa938d011205778bbd9af\transformed\jetified-profileinstaller-1.3.1\res
+com.vibe.app.test.app-core-runtime-2.2.0-8 C:\Users\khanm75\.gradle\caches\transforms-3\28d5ee134d8bb03e9851837101c408c2\transformed\core-runtime-2.2.0\res
+com.vibe.app.test.app-jetified-ui-util-release-9 C:\Users\khanm75\.gradle\caches\transforms-3\3076932c20c04c47c3f5b302b939b239\transformed\jetified-ui-util-release\res
+com.vibe.app.test.app-jetified-activity-1.8.2-10 C:\Users\khanm75\.gradle\caches\transforms-3\358f3b39ff11dc9108b4c2882cc56ae9\transformed\jetified-activity-1.8.2\res
+com.vibe.app.test.app-lifecycle-viewmodel-2.7.0-11 C:\Users\khanm75\.gradle\caches\transforms-3\39713fd3b81eb131005ccbb624e5c184\transformed\lifecycle-viewmodel-2.7.0\res
+com.vibe.app.test.app-jetified-ui-test-release-12 C:\Users\khanm75\.gradle\caches\transforms-3\4e943189ef6331aebe47912d531d64b0\transformed\jetified-ui-test-release\res
+com.vibe.app.test.app-jetified-lifecycle-process-2.7.0-13 C:\Users\khanm75\.gradle\caches\transforms-3\4f4c370e2273334d110b59eb9dc73ea2\transformed\jetified-lifecycle-process-2.7.0\res
+com.vibe.app.test.app-jetified-activity-compose-1.8.2-14 C:\Users\khanm75\.gradle\caches\transforms-3\5b36fe8b5c5661113b0df6a33a524226\transformed\jetified-activity-compose-1.8.2\res
+com.vibe.app.test.app-jetified-annotation-experimental-1.4.0-15 C:\Users\khanm75\.gradle\caches\transforms-3\6c6446ab974fff39b6b28e25efb1f1b2\transformed\jetified-annotation-experimental-1.4.0\res
+com.vibe.app.test.app-jetified-savedstate-1.2.1-16 C:\Users\khanm75\.gradle\caches\transforms-3\770492304a080ee7ca9213dbf613f7bd\transformed\jetified-savedstate-1.2.1\res
+com.vibe.app.test.app-jetified-ui-test-junit4-release-17 C:\Users\khanm75\.gradle\caches\transforms-3\82d9602eb57d6129ab4ff3e296607326\transformed\jetified-ui-test-junit4-release\res
+com.vibe.app.test.app-jetified-lifecycle-viewmodel-ktx-2.7.0-18 C:\Users\khanm75\.gradle\caches\transforms-3\84689a8c34e6250b213b8251d3e50b79\transformed\jetified-lifecycle-viewmodel-ktx-2.7.0\res
+com.vibe.app.test.app-jetified-core-1.5.0-19 C:\Users\khanm75\.gradle\caches\transforms-3\954f1e394a592be5aba5cca39d55afc6\transformed\jetified-core-1.5.0\res
+com.vibe.app.test.app-jetified-ui-geometry-release-20 C:\Users\khanm75\.gradle\caches\transforms-3\a136472be75f72c3374834284b269a90\transformed\jetified-ui-geometry-release\res
+com.vibe.app.test.app-jetified-lifecycle-viewmodel-savedstate-2.7.0-21 C:\Users\khanm75\.gradle\caches\transforms-3\b2772dd38d1927dd4cc12ea063570810\transformed\jetified-lifecycle-viewmodel-savedstate-2.7.0\res
+com.vibe.app.test.app-jetified-core-ktx-1.13.0-22 C:\Users\khanm75\.gradle\caches\transforms-3\c6e2c6398871e2ce9f1343a1c33dc27d\transformed\jetified-core-ktx-1.13.0\res
+com.vibe.app.test.app-jetified-emoji2-1.3.0-23 C:\Users\khanm75\.gradle\caches\transforms-3\c7b4a2c74af1725b4438572340b30dca\transformed\jetified-emoji2-1.3.0\res
+com.vibe.app.test.app-jetified-runtime-release-24 C:\Users\khanm75\.gradle\caches\transforms-3\e1d152fb4283b431073158bc071ba459\transformed\jetified-runtime-release\res
+com.vibe.app.test.app-jetified-activity-ktx-1.8.2-25 C:\Users\khanm75\.gradle\caches\transforms-3\e686a701048780cab02f05b9699b0fb7\transformed\jetified-activity-ktx-1.8.2\res
+com.vibe.app.test.app-jetified-customview-poolingcontainer-1.0.0-26 C:\Users\khanm75\.gradle\caches\transforms-3\e78eab234720238f592cebb10b63c420\transformed\jetified-customview-poolingcontainer-1.0.0\res
+com.vibe.app.test.app-lifecycle-runtime-2.7.0-27 C:\Users\khanm75\.gradle\caches\transforms-3\efe9e02626f20a17ae3a79bd7d3c5f6d\transformed\lifecycle-runtime-2.7.0\res
+com.vibe.app.test.app-jetified-lifecycle-runtime-ktx-2.7.0-28 C:\Users\khanm75\.gradle\caches\transforms-3\f4d1cad2471969225a8accdfc345a4b4\transformed\jetified-lifecycle-runtime-ktx-2.7.0\res
+com.vibe.app.test.app-jetified-savedstate-ktx-1.2.1-29 C:\Users\khanm75\.gradle\caches\transforms-3\f657cdbbc1071f6da4a9c3d0671cb987\transformed\jetified-savedstate-ktx-1.2.1\res
+com.vibe.app.test.app-jetified-startup-runtime-1.1.1-30 C:\Users\khanm75\.gradle\caches\transforms-3\fa7fee5e7675ac7ab59e638dab723b1f\transformed\jetified-startup-runtime-1.1.1\res
+com.vibe.app.test.app-androidTest-31 C:\Users\khanm75\Downloads\my pet projects\vibe G\app\build\generated\res\resValues\androidTest\debug
+com.vibe.app.test.app-mergeDebugAndroidTestResources-32 C:\Users\khanm75\Downloads\my pet projects\vibe G\app\build\intermediates\incremental\debugAndroidTest\mergeDebugAndroidTestResources\merged.dir
+com.vibe.app.test.app-mergeDebugAndroidTestResources-33 C:\Users\khanm75\Downloads\my pet projects\vibe G\app\build\intermediates\incremental\debugAndroidTest\mergeDebugAndroidTestResources\stripped.dir
+com.vibe.app.test.app-merged_res-34 C:\Users\khanm75\Downloads\my pet projects\vibe G\app\build\intermediates\merged_res\debugAndroidTest

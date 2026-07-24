@@ -1,0 +1,69 @@
+com.vibe.app-jetified-lifecycle-viewmodel-compose-2.7.0-0 C:\Users\khanm75\.gradle\caches\transforms-3\00292db64227a69186a2d4f41f13aa4e\transformed\jetified-lifecycle-viewmodel-compose-2.7.0\res
+com.vibe.app-jetified-ui-text-release-1 C:\Users\khanm75\.gradle\caches\transforms-3\01282a0fca8255ea05a4e133e0085002\transformed\jetified-ui-text-release\res
+com.vibe.app-jetified-ui-release-2 C:\Users\khanm75\.gradle\caches\transforms-3\065a1139417637f0aa16254bd2875210\transformed\jetified-ui-release\res
+com.vibe.app-jetified-material-icons-extended-release-3 C:\Users\khanm75\.gradle\caches\transforms-3\091fdf9d0d8a4b355f8a30bd68ac2fff\transformed\jetified-material-icons-extended-release\res
+com.vibe.app-cardview-1.0.0-4 C:\Users\khanm75\.gradle\caches\transforms-3\0be01a821741c593efa44b8a55bf3138\transformed\cardview-1.0.0\res
+com.vibe.app-jetified-runtime-saveable-release-5 C:\Users\khanm75\.gradle\caches\transforms-3\0d8c961115a5cfbf3f5e559dbedcd521\transformed\jetified-runtime-saveable-release\res
+com.vibe.app-jetified-animation-release-6 C:\Users\khanm75\.gradle\caches\transforms-3\0de68cb2549985a18797fbb0457f4822\transformed\jetified-animation-release\res
+com.vibe.app-lifecycle-livedata-core-2.7.0-7 C:\Users\khanm75\.gradle\caches\transforms-3\0e1c5a032cb54386cfeec424748c7ccc\transformed\lifecycle-livedata-core-2.7.0\res
+com.vibe.app-lifecycle-livedata-2.7.0-8 C:\Users\khanm75\.gradle\caches\transforms-3\0e495b8704a50c0e30874ada24cbc7e4\transformed\lifecycle-livedata-2.7.0\res
+com.vibe.app-constraintlayout-2.0.1-9 C:\Users\khanm75\.gradle\caches\transforms-3\13f843fa4861f8ac699a4ac790503664\transformed\constraintlayout-2.0.1\res
+com.vibe.app-core-1.13.0-10 C:\Users\khanm75\.gradle\caches\transforms-3\14bbecf8f9cbec659c4a40c02a761a56\transformed\core-1.13.0\res
+com.vibe.app-navigation-common-2.7.7-11 C:\Users\khanm75\.gradle\caches\transforms-3\17cd81e73df03c4d44e1ca326bc99b03\transformed\navigation-common-2.7.7\res
+com.vibe.app-jetified-ui-graphics-release-12 C:\Users\khanm75\.gradle\caches\transforms-3\17e0d9d531d2d57a6f367808f9fc332b\transformed\jetified-ui-graphics-release\res
+com.vibe.app-jetified-ui-unit-release-13 C:\Users\khanm75\.gradle\caches\transforms-3\1b26f1fd10e2d826797ecc34b0a2734e\transformed\jetified-ui-unit-release\res
+com.vibe.app-jetified-ui-test-manifest-1.6.2-14 C:\Users\khanm75\.gradle\caches\transforms-3\1cd1f0cbb1020e46d5e6ef02f3aaac9f\transformed\jetified-ui-test-manifest-1.6.2\res
+com.vibe.app-material-1.12.0-15 C:\Users\khanm75\.gradle\caches\transforms-3\21d7b10497d4b2c11c2bdd44d248440d\transformed\material-1.12.0\res
+com.vibe.app-coordinatorlayout-1.1.0-16 C:\Users\khanm75\.gradle\caches\transforms-3\25e107d7080dcab6dde9513580c2b05a\transformed\coordinatorlayout-1.1.0\res
+com.vibe.app-jetified-profileinstaller-1.3.1-17 C:\Users\khanm75\.gradle\caches\transforms-3\261c84acee9fa938d011205778bbd9af\transformed\jetified-profileinstaller-1.3.1\res
+com.vibe.app-appcompat-1.6.1-18 C:\Users\khanm75\.gradle\caches\transforms-3\26587933f836930561923304ddf44e63\transformed\appcompat-1.6.1\res
+com.vibe.app-jetified-material-ripple-release-19 C:\Users\khanm75\.gradle\caches\transforms-3\280d1601ffd999094ec7e9de5129b8d9\transformed\jetified-material-ripple-release\res
+com.vibe.app-core-runtime-2.2.0-20 C:\Users\khanm75\.gradle\caches\transforms-3\28d5ee134d8bb03e9851837101c408c2\transformed\core-runtime-2.2.0\res
+com.vibe.app-jetified-material3-release-21 C:\Users\khanm75\.gradle\caches\transforms-3\2a7a5be98cfff8823329b3d927a15d3d\transformed\jetified-material3-release\res
+com.vibe.app-jetified-ui-util-release-22 C:\Users\khanm75\.gradle\caches\transforms-3\3076932c20c04c47c3f5b302b939b239\transformed\jetified-ui-util-release\res
+com.vibe.app-jetified-animation-core-release-23 C:\Users\khanm75\.gradle\caches\transforms-3\34ab9037c24a566697901e37cef4f15b\transformed\jetified-animation-core-release\res
+com.vibe.app-jetified-activity-1.8.2-24 C:\Users\khanm75\.gradle\caches\transforms-3\358f3b39ff11dc9108b4c2882cc56ae9\transformed\jetified-activity-1.8.2\res
+com.vibe.app-lifecycle-viewmodel-2.7.0-25 C:\Users\khanm75\.gradle\caches\transforms-3\39713fd3b81eb131005ccbb624e5c184\transformed\lifecycle-viewmodel-2.7.0\res
+com.vibe.app-fragment-1.3.6-26 C:\Users\khanm75\.gradle\caches\transforms-3\39ecf6dbda0eade895cd8e6677b19b6d\transformed\fragment-1.3.6\res
+com.vibe.app-jetified-material-icons-core-release-27 C:\Users\khanm75\.gradle\caches\transforms-3\3d9ca511a304e1ed24d924196e09c53e\transformed\jetified-material-icons-core-release\res
+com.vibe.app-jetified-navigation-compose-2.7.7-28 C:\Users\khanm75\.gradle\caches\transforms-3\3ddd81e1bba572d23b47080a79acec61\transformed\jetified-navigation-compose-2.7.7\res
+com.vibe.app-jetified-lifecycle-livedata-core-ktx-2.7.0-29 C:\Users\khanm75\.gradle\caches\transforms-3\3eb193eaf995e154ef56277464cf0852\transformed\jetified-lifecycle-livedata-core-ktx-2.7.0\res
+com.vibe.app-jetified-emoji2-views-helper-1.3.0-30 C:\Users\khanm75\.gradle\caches\transforms-3\405bcb5196b80c5944b7e597a354742b\transformed\jetified-emoji2-views-helper-1.3.0\res
+com.vibe.app-jetified-lifecycle-process-2.7.0-31 C:\Users\khanm75\.gradle\caches\transforms-3\4f4c370e2273334d110b59eb9dc73ea2\transformed\jetified-lifecycle-process-2.7.0\res
+com.vibe.app-jetified-activity-compose-1.8.2-32 C:\Users\khanm75\.gradle\caches\transforms-3\5b36fe8b5c5661113b0df6a33a524226\transformed\jetified-activity-compose-1.8.2\res
+com.vibe.app-jetified-lottie-6.4.0-33 C:\Users\khanm75\.gradle\caches\transforms-3\658e11fcbbd6b37576e87d9aae49f314\transformed\jetified-lottie-6.4.0\res
+com.vibe.app-jetified-ui-tooling-release-34 C:\Users\khanm75\.gradle\caches\transforms-3\6b89e5163c1eed3e31b14380499f358d\transformed\jetified-ui-tooling-release\res
+com.vibe.app-jetified-annotation-experimental-1.4.0-35 C:\Users\khanm75\.gradle\caches\transforms-3\6c6446ab974fff39b6b28e25efb1f1b2\transformed\jetified-annotation-experimental-1.4.0\res
+com.vibe.app-transition-1.5.0-36 C:\Users\khanm75\.gradle\caches\transforms-3\720072abc064cf9083835d76863f1abf\transformed\transition-1.5.0\res
+com.vibe.app-jetified-savedstate-1.2.1-37 C:\Users\khanm75\.gradle\caches\transforms-3\770492304a080ee7ca9213dbf613f7bd\transformed\jetified-savedstate-1.2.1\res
+com.vibe.app-jetified-lifecycle-viewmodel-ktx-2.7.0-38 C:\Users\khanm75\.gradle\caches\transforms-3\84689a8c34e6250b213b8251d3e50b79\transformed\jetified-lifecycle-viewmodel-ktx-2.7.0\res
+com.vibe.app-navigation-common-ktx-2.7.7-39 C:\Users\khanm75\.gradle\caches\transforms-3\8ff2b197d2821a625c88907a07d499e9\transformed\navigation-common-ktx-2.7.7\res
+com.vibe.app-jetified-foundation-release-40 C:\Users\khanm75\.gradle\caches\transforms-3\9966c1c06c6ed7f61fdf1aab974d5215\transformed\jetified-foundation-release\res
+com.vibe.app-jetified-appcompat-resources-1.6.1-41 C:\Users\khanm75\.gradle\caches\transforms-3\9b38ddbb101e7c245c78ad999ed5401c\transformed\jetified-appcompat-resources-1.6.1\res
+com.vibe.app-navigation-runtime-ktx-2.7.7-42 C:\Users\khanm75\.gradle\caches\transforms-3\9f0cb941c5c40fd9e305d77d5947bed1\transformed\navigation-runtime-ktx-2.7.7\res
+com.vibe.app-jetified-ui-geometry-release-43 C:\Users\khanm75\.gradle\caches\transforms-3\a136472be75f72c3374834284b269a90\transformed\jetified-ui-geometry-release\res
+com.vibe.app-drawerlayout-1.1.1-44 C:\Users\khanm75\.gradle\caches\transforms-3\ab304d39b5de749994846c63c67459fd\transformed\drawerlayout-1.1.1\res
+com.vibe.app-jetified-lifecycle-viewmodel-savedstate-2.7.0-45 C:\Users\khanm75\.gradle\caches\transforms-3\b2772dd38d1927dd4cc12ea063570810\transformed\jetified-lifecycle-viewmodel-savedstate-2.7.0\res
+com.vibe.app-jetified-ui-tooling-preview-release-46 C:\Users\khanm75\.gradle\caches\transforms-3\c34f40d50d5b64f7cb61598ffd57fbb5\transformed\jetified-ui-tooling-preview-release\res
+com.vibe.app-jetified-viewpager2-1.0.0-47 C:\Users\khanm75\.gradle\caches\transforms-3\c6d9077d73954d662a9e41547d67aa23\transformed\jetified-viewpager2-1.0.0\res
+com.vibe.app-jetified-core-ktx-1.13.0-48 C:\Users\khanm75\.gradle\caches\transforms-3\c6e2c6398871e2ce9f1343a1c33dc27d\transformed\jetified-core-ktx-1.13.0\res
+com.vibe.app-jetified-emoji2-1.3.0-49 C:\Users\khanm75\.gradle\caches\transforms-3\c7b4a2c74af1725b4438572340b30dca\transformed\jetified-emoji2-1.3.0\res
+com.vibe.app-jetified-foundation-layout-release-50 C:\Users\khanm75\.gradle\caches\transforms-3\dbba7ce54e62c6920f9e12c2d8540d1b\transformed\jetified-foundation-layout-release\res
+com.vibe.app-jetified-ui-tooling-data-release-51 C:\Users\khanm75\.gradle\caches\transforms-3\deb025f55c576104f1f800137f0c2ec5\transformed\jetified-ui-tooling-data-release\res
+com.vibe.app-jetified-runtime-release-52 C:\Users\khanm75\.gradle\caches\transforms-3\e1d152fb4283b431073158bc071ba459\transformed\jetified-runtime-release\res
+com.vibe.app-jetified-activity-ktx-1.8.2-53 C:\Users\khanm75\.gradle\caches\transforms-3\e686a701048780cab02f05b9699b0fb7\transformed\jetified-activity-ktx-1.8.2\res
+com.vibe.app-jetified-customview-poolingcontainer-1.0.0-54 C:\Users\khanm75\.gradle\caches\transforms-3\e78eab234720238f592cebb10b63c420\transformed\jetified-customview-poolingcontainer-1.0.0\res
+com.vibe.app-navigation-runtime-2.7.7-55 C:\Users\khanm75\.gradle\caches\transforms-3\ebc342633d42e38b33079c6fd9987922\transformed\navigation-runtime-2.7.7\res
+com.vibe.app-lifecycle-runtime-2.7.0-56 C:\Users\khanm75\.gradle\caches\transforms-3\efe9e02626f20a17ae3a79bd7d3c5f6d\transformed\lifecycle-runtime-2.7.0\res
+com.vibe.app-recyclerview-1.1.0-57 C:\Users\khanm75\.gradle\caches\transforms-3\f34bab8525d1d805393660af5ccde9ea\transformed\recyclerview-1.1.0\res
+com.vibe.app-jetified-lifecycle-runtime-ktx-2.7.0-58 C:\Users\khanm75\.gradle\caches\transforms-3\f4d1cad2471969225a8accdfc345a4b4\transformed\jetified-lifecycle-runtime-ktx-2.7.0\res
+com.vibe.app-jetified-savedstate-ktx-1.2.1-59 C:\Users\khanm75\.gradle\caches\transforms-3\f657cdbbc1071f6da4a9c3d0671cb987\transformed\jetified-savedstate-ktx-1.2.1\res
+com.vibe.app-jetified-startup-runtime-1.1.1-60 C:\Users\khanm75\.gradle\caches\transforms-3\fa7fee5e7675ac7ab59e638dab723b1f\transformed\jetified-startup-runtime-1.1.1\res
+com.vibe.app-jetified-coil-base-2.6.0-61 C:\Users\khanm75\.gradle\caches\transforms-3\fb4d1fa6d74e3a14b8c914ce98a0fe45\transformed\jetified-coil-base-2.6.0\res
+com.vibe.app-jetified-material-release-62 C:\Users\khanm75\.gradle\caches\transforms-3\fdf5a48e240bda504f3af55b6e34068d\transformed\jetified-material-release\res
+com.vibe.app-resValues-63 C:\Users\khanm75\Downloads\my pet projects\vibeGcode\vibeG\app\build\generated\res\resValues\debug
+com.vibe.app-packageDebugResources-64 C:\Users\khanm75\Downloads\my pet projects\vibeGcode\vibeG\app\build\intermediates\incremental\debug\packageDebugResources\merged.dir
+com.vibe.app-packageDebugResources-65 C:\Users\khanm75\Downloads\my pet projects\vibeGcode\vibeG\app\build\intermediates\incremental\debug\packageDebugResources\stripped.dir
+com.vibe.app-merged_res-66 C:\Users\khanm75\Downloads\my pet projects\vibeGcode\vibeG\app\build\intermediates\merged_res\debug
+com.vibe.app-debug-67 C:\Users\khanm75\Downloads\my pet projects\vibeGcode\vibeG\app\src\debug\res
+com.vibe.app-main-68 C:\Users\khanm75\Downloads\my pet projects\vibeGcode\vibeG\app\src\main\res
